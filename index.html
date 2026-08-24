@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sacred Mountain Monastery</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Sacred Mountain Monastery</h1>
+        <p>Experience Peace, Wisdom, and Serenity</p>
+    </header>
+
+    <nav>
+        <a href="#gallery">Gallery</a>
+        <a href="#map-section">Location</a>
+        <a href="#coins">Earn Coins</a>
+        <a href="#sessions">Live Sessions</a>
+    </nav>
+
+    <div class="container">
+        <section class="section" id="gallery">
+            <h2>Monastery Gallery</h2>
+            <p>Explore the beauty and tranquility of our monastery through these images.</p>
+
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1547981609-4b6bfc67c272?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Monastery Exterior">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1580502304784-8985b7eb7260?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Prayer Hall">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1551524165-14a7ab6c82a8?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Meditation Garden">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1596962247341-3b21bbd6996?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Ancient Scriptures">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1580502304784-8985b7eb7260?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Monk in Meditation">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1547981609-4b6bfc67c272?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Mountain View">
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="map-section">
+            <h2>Our Location</h2>
+            <p>Find your way to our peaceful monastery nestled in the mountains.</p>
+
+            <div id="map"></div>
+        </section>
+
+        <section class="section" id="coins">
+            <h2>Earn Redeemable Coins</h2>
+            <p>Share your experience with us and earn coins that can be redeemed at local shops or in partner apps.</p>
+
+            <div class="coin-system">
+                <h3>Upload Your Monastery Selfie</h3>
+                <p>For each verified selfie at our monastery, you'll earn 5 coins!</p>
+
+                <div class="coin-count">Your Coins: <span id="coin-count">0</span></div>
+
+                <div class="upload-area" id="upload-area">
+                    <p>Click here or drag and drop your selfie</p>
+                    <input type="file" id="file-input" accept="image/*" style="display: none;">
+                </div>
+
+                <button class="btn" id="upload-btn">Upload Photo</button>
+
+                <div id="upload-status"></div>
+            </div>
+        </section>
+
+        <section class="section" id="sessions">
+            <h2>Live Sessions with Monks</h2>
+            <p>Join our monks for meditation, teachings, and Q&amp;A sessions.</p>
+
+            <div class="live-session">
+                <div class="session-info">
+                    <h3>Weekly Meditation Guidance</h3>
+                    <p>Every Saturday at 10:00 AM</p>
+                    <p>Join our experienced monks for guided meditation sessions. Learn techniques that have been practiced for centuries.</p>
+
+                    <h3>Wisdom Teachings &amp; Q&amp;A</h3>
+                    <p>Every Wednesday at 4:00 PM</p>
+                    <p>Ask questions about mindfulness, Buddhist philosophy, or daily practice.</p>
+
+                    <button class="btn">Schedule a Private Session</button>
+                </div>
+
+                <div class="session-image">
+                    <img src="https://images.unsplash.com/photo-1547981609-4b6bfc67c272?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Monk in meditation">
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>Sacred Mountain Monastery © 2023 | Peace and Wisdom for All</p>
+        <p>Contact: info@sacredmountain.org | Phone: +123 456 7890</p>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
